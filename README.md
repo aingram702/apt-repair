@@ -1,2 +1,2 @@
 # apt-repair
-PacketShadow
+APT Repair Script for Debian/Ubuntu/Kali/Pop!_OS
